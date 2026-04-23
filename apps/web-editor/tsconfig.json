@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "types": ["vite/client"],
+    "paths": {
+      "@necrotown/core": ["../../packages/core/src"],
+      "@necrotown/runtime": ["../../packages/runtime/src"],
+      "@necrotown/types": ["../../packages/types/src"]
+    }
+  },
+  "include": ["src"]
+}
