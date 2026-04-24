@@ -1,0 +1,14 @@
+{
+  "name": "necrotown-prototype",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @necrotown/web-editor",
+    "build": "npm run build -ws",
+    "typecheck": "npm run typecheck -ws"
+  }
+}
